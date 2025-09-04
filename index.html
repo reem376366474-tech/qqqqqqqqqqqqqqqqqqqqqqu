@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="w-75 m-auto mt-3">
+    <label>title</label>
+  <input type="text" id="title" class="form-control my-2" >
+  <label>author</label>
+  <input type="text" id="author" class="form-control my-2" >
+  <label>year</label>
+  <input type="text" id="year" class="form-control my-2" >
+  <button onclick="submit()" class="btn btn-primary">submit</button>
+  <button onclick="update()" class="btn btn-success">update</button>
+
+    <table class="table  text-center  table-striped  mt-5 ">
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Title</th>
+      <th scope="col">author</th>
+      <th scope="col">year</th>
+      <th scope="col">Delete</th>
+      <th scope="col">Update</th>
+
+    </tr>
+  </thead>
+  <tbody id="t-body">
+    
+  </tbody>
+</table>
+
+  </div>
+<script src="js/bootstrap.bundle.min.js"></script>  
+<script src="js/index.js"></script>
+</body>
+</html>
